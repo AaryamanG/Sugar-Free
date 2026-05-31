@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Scanning Bracket Corners (Safe zone 21 to 87 is 66dp) -->
+    <!-- Top-Left Bracket -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 30,40 L 30,30 L 40,30" />
+        
+    <!-- Top-Right Bracket -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 78,40 L 78,30 L 68,30" />
+        
+    <!-- Bottom-Left Bracket -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 30,68 L 30,78 L 40,78" />
+        
+    <!-- Bottom-Right Bracket -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 78,68 L 78,78 L 68,78" />
+
+    <!-- Pulsing Scan Laser line in beautiful Amber (#F59E0B) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:pathData="M 32,54 L 76,54" />
+
+    <!-- Magnifying Glass Search Center Icon (White, bold, filled shape) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 54,40 C 47.37,40 42,45.37 42,52 C 42,58.63 47.37,64 54,64 C 56.78,64 59.33,63.04 61.38,61.42 L 67.96,68 L 70,65.96 L 63.42,59.38 C 65.04,57.33 66,54.78 66,52 C 66,45.37 60.63,40 54,40 Z M 54,44 C 58.42,44 62,47.58 62,52 C 62,56.42 58.42,60 54,60 C 49.58,60 46,56.42 46,52 C 46,47.58 49.58,44 54,44 Z" />
+
+</vector>

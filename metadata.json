@@ -1,0 +1,6 @@
+{
+  "name": "SugarScan AI",
+  "description": "An AI-powered smart food scanner to detect hidden sugars, estimate sugar levels, and guide healthier eating decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
