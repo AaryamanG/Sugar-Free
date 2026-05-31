@@ -1,21 +1,51 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# SugarScan AI
 
-# Run and deploy your AI Studio app
+SugarScan AI is a mobile app that helps users understand how much sugar is in packaged foods and real foods such as sweets, desserts, drinks, and homemade dishes.
 
-This contains everything you need to run your app locally.
+The app can scan food labels, ingredient lists, barcodes, and food photos to estimate sugar levels, detect hidden sugar names, and provide a simple health verdict such as Healthy, Moderate, or Unhealthy.
 
-View your app in AI Studio: https://ai.studio/apps/fa5f3251-5508-40c3-9ca8-8bd7d4970144
+## Features
+- Barcode and nutrition label scanning
+- OCR-based ingredient analysis
+- Hidden sugar name detection
+- Food photo recognition for sweets and open food
+- Sugar level estimation
+- Simple health scoring
+- Scan history
 
-## Run Locally
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+Initial release of SugarScan AI.
+
+What changed:
+- Added food scanning for packaged foods and real foods.
+- Added sugar level detection for sweets, desserts, and drinks.
+- Added hidden sugar name detection from ingredient lists.
+- Added health rating system: Healthy, Moderate, or Unhealthy.
+- Added results screen with sugar insights and simple explanations.
+- Added scan history for previously analyzed foods.
+- Improved app UI with clean health-focused design.
 
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+
+Initial release of SugarScan AI with food scanning, sugar estimation, hidden sugar detection, and simple health analysis for packaged foods and sweets.
+
+
+
+
+
+
+
+
+
+
+How to install the app
+
+1. Open the GitHub repository.
+2. Go to the Releases section.
+3. Open the latest release.
+4. Under Assets, tap the APK file to download it.
+5. If Android shows a warning, tap Download anyway.
+6. After the download finishes, open the APK file.
+7. If prompted, allow your browser or file manager to install unknown apps.
+8. Tap Install.
+9. Open the app after installation is complete.
